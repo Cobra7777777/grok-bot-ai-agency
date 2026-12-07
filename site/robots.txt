@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cobra7777777.github.io/grok-bot-ai-agency/sitemap.xml
