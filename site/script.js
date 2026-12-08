@@ -1,10 +1,9 @@
 /* ============================================================
- * TODO: Telegram contact
- * Replace TELEGRAM_URL with the real link, then save.
- * Example: const TELEGRAM_URL = "https://t.me/your_username";
+ * Telegram contact: @SV_DIGITAL_AGENCY
  * This constant is the only Telegram URL on the site.
+ * Every [data-telegram] button and link uses it.
  * ============================================================ */
-const TELEGRAM_URL = "https://t.me/TODO_SVYATOSLAV";
+const TELEGRAM_URL = "https://t.me/SV_DIGITAL_AGENCY";
 
 (function () {
   "use strict";
